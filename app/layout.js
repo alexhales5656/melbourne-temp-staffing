@@ -16,7 +16,8 @@ export const metadata = {
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   alternates: { canonical: "/" },
-  verification: { google: "<meta name="google-site-verification" content="XnCuyWNceYxVYXTHNUCW5zPKr65MoOmsQMyewxMbqWQ" />" },  robots: {
+    verification: { google: "XnCuyWNceYxVYXTHNUCW5zPKr65MoOmsQMyewxMbqWQ" },
+  robots: {  robots: {
     index: true,
     follow: true,
     googleBot: {
